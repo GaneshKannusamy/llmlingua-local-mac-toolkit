@@ -348,4 +348,4 @@ If yes to all three, you have a new permanent optimization in your pipeline. If 
 
 ---
 
-Built by a Principal AI Architect who got tired of watching token spend on verbose prompts. Tested on real documents. Shared because A/B validation beats vendor benchmarks.
+Built by Ganesh Kannusamy who got tired of watching token spend on verbose prompts. Tested on real documents. Shared because A/B validation beats vendor benchmarks.
